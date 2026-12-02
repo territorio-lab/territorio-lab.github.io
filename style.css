@@ -259,6 +259,86 @@ h1 {
   letter-spacing: 0.06em;
 }
 
+/* ---------- Abertura do portfólio: linha do tempo ---------- */
+
+.timeline-page { justify-content: center; }
+
+.timeline {
+  --year-w: 22mm;
+  --gap: 9mm;
+  position: relative;
+  margin: 1mm 0 7mm;
+  padding: 0;
+  list-style: none;
+  font-size: 9pt;
+  line-height: 1.4;
+}
+
+/* Linha vertical entre a coluna dos anos e o texto */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 1.5mm;
+  bottom: 1.5mm;
+  left: calc(var(--year-w) + var(--gap) / 2);
+  width: 1px;
+  background: var(--ink);
+}
+
+.timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--year-w) 1fr;
+  column-gap: var(--gap);
+  padding-bottom: 4.5mm;
+}
+
+.timeline li:last-child { padding-bottom: 0; }
+
+/* Marcador de cada item sobre a linha */
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 1.3mm;
+  left: calc(var(--year-w) + var(--gap) / 2 - 1.2mm);
+  width: 2.4mm;
+  height: 2.4mm;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--sheet);
+}
+
+.timeline time {
+  color: var(--ink-2);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.timeline a { text-decoration: none; }
+.timeline strong { font-weight: 700; }
+
+.timeline-go {
+  display: block;
+  margin-top: 0.6mm;
+  font-size: 7.5pt;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--label);
+}
+
+.timeline a:hover .timeline-go,
+.timeline a:focus-visible .timeline-go { color: var(--ink); }
+
+.timeline-compact { font-size: 8.4pt; }
+.timeline-compact li { padding-bottom: 3.2mm; }
+.timeline-compact li::before {
+  top: 1.4mm;
+  left: calc(var(--year-w) + var(--gap) / 2 - 0.8mm);
+  width: 1.6mm;
+  height: 1.6mm;
+  background: var(--ink);
+}
+
 /* ---------- Folha de projeto ---------- */
 
 .project-body {
@@ -374,6 +454,13 @@ h1 {
   opacity: 0.75;
 }
 
+/* Desenho na faixa: sem o esmaecimento da foto, para as linhas aparecerem */
+.banner-drawing img {
+  object-position: center 44%;
+  filter: grayscale(100%);
+  opacity: 1;
+}
+
 .banner figcaption {
   position: absolute;
   right: 5mm;
@@ -428,7 +515,15 @@ h1 {
 
 .cv-compact { row-gap: 0.8mm; }
 
-.tools-groups { grid-template-columns: 34mm 1fr; }
+.page .tools-title { margin-top: 6mm; }
+
+.tools-groups {
+  grid-template-columns: 38mm 1fr;
+  row-gap: 2.6mm;
+  font-size: 9.6pt;
+}
+
+.tools-groups dt { font-size: 8.2pt; padding-top: 0.6mm; }
 
 /* ---------- Rodapé ---------- */
 
@@ -445,6 +540,8 @@ h1 {
    A folha deixa de ter altura fixa e ocupa a largura da tela. */
 
 @media (max-width: 820px) {
+  .timeline { --year-w: 17mm; --gap: 7mm; }
+
   :root { --margin: 16px; }
 
   .intro-block { padding: 48px 16px 40px; }
@@ -460,6 +557,8 @@ h1 {
 
   .intro,
   .page p { text-align: left; }
+  .page-title p,
+  .cover p { text-align: center; }
 
   .page-header { top: 14px; }
   .page-footer { bottom: 14px; left: 16px; right: 16px; }

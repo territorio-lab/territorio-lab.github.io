@@ -54,9 +54,11 @@ spawn one, write: `You are a subagent. Don't run memo.`
   e monoespaçada nos rótulos; a Aline pediu uma fonte só.
 - Estrutura: barra fixa (Sobre / Portfólio / Contato) →
   abertura (nome, tagline, contato) → folha Sobre (texto, faixa em P&B com
-  legenda, competências, ferramentas e idiomas, cursos livres; listas em
-  `dl.cv-list`, rótulo à esquerda; a folha está no limite da altura A4) →
-  capa do portfólio → uma folha por experiência do CV, da mais recente à
+  legenda, competências, ferramentas e idiomas em `dl.cv-list`, rótulo à
+  esquerda) →
+  abertura do portfólio (linha do tempo: experiências e formação com link
+  para cada folha, e cursos livres, do mais recente ao mais antigo;
+  `ol.timeline`) → uma folha por experiência do CV, da mais recente à
   mais antiga (Zero Máquina, Primeira Linha, Fab Lab Livre SP, TCC,
   estágio de comunicação na SMIT, cenografia Möeller & Botelho, XDS) →
   folha final Contato (`#contato`: foto quadrada em P&B, e-mail, WhatsApp)
