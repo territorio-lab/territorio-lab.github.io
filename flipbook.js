@@ -1,5 +1,8 @@
-// Caderno do TCC (flip book) — usado só em projetos/dados-e-territorio.html.
+// Flip book — usado em tcc.html (caderno do TCC) e relatorio-smit.html.
 // As páginas vêm de um JSON na própria página (null = página em branco).
+// No #flipbook: data-base (pasta das imagens), data-page-width e
+// data-page-height (proporção da página) e data-alt (fim do texto
+// alternativo de cada página, ex.: "do caderno do TCC").
 // Biblioteca: StPageFlip 2.0.7 (MIT), em vendor/page-flip/.
 (() => {
   const el = document.getElementById('flipbook');
@@ -17,7 +20,7 @@
     if (file) {
       const img = document.createElement('img');
       img.dataset.src = base + file;
-      img.alt = `Página ${i + 1} do caderno do TCC`;
+      img.alt = `Página ${i + 1} ${el.dataset.alt || ''}`.trim();
       img.draggable = false;
       page.append(img);
     }
@@ -37,15 +40,18 @@
   };
   loadAround(0);
 
-  // Proporção da página do PDF: 595 × 751 pt.
+  // Proporção da página vem do HTML (padrão: caderno do TCC, 595 × 751 pt).
+  const pageW = Number(el.dataset.pageWidth) || 500;
+  const pageH = Number(el.dataset.pageHeight) || 631;
+  const ratio = pageH / pageW;
   const book = new St.PageFlip(el, {
-    width: 500,
-    height: 631,
+    width: pageW,
+    height: pageH,
     size: 'stretch',
     minWidth: 260,
     maxWidth: 560,
-    minHeight: 328,
-    maxHeight: 707,
+    minHeight: Math.round(260 * ratio),
+    maxHeight: Math.round(560 * ratio),
     showCover: true,
     maxShadowOpacity: 0.4,
     mobileScrollSupport: true,

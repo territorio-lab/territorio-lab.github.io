@@ -3,130 +3,389 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Território Lab — estúdio independente de design, fabricação digital e experimentação computacional.">
-  <meta name="theme-color" content="#171914">
-  <title>Território Lab — Design, território e fabricação</title>
+  <meta name="description" content="Território Lab — portfólio de Aline Yuri Tsushima Menezes: arquitetura, fabricação digital e território.">
+  <title>Aline Yuri Tsushima Menezes — Território Lab</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
-<body class="home">
+<body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Território Lab — início">
-      <span class="brand-mark" aria-hidden="true">T<span>·</span>L</span>
-      <span class="brand-name">TERRITÓRIO<br>LAB<span class="brand-period">.</span></span>
-    </a>
-
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span class="menu-toggle-lines" aria-hidden="true"></span>
-      <span class="sr-only">abrir menu</span>
-    </button>
-
-    <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
-      <a href="#projetos">projetos</a>
-      <a href="#sobre">sobre</a>
-      <a href="#contato">contato</a>
-    </nav>
-
-    <nav class="social-links header-social" aria-label="Redes sociais">
-      <a href="https://www.instagram.com/territoriolab.io/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/alineyuritm/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5A1.5 1.5 0 1 0 5 5.5a1.5 1.5 0 0 0 0 3ZM3.8 10h2.4v10H3.8V10Zm4 0h2.3v1.4h.1c.3-.6 1.2-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8V20h-2.4v-4.9c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H7.8V10Z" fill="currentColor"/></svg>
-      </a>
-      <a href="https://alineyuritm.medium.com/" target="_blank" rel="noopener noreferrer" aria-label="Medium">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><mask id="medium-cutout-header"><rect width="24" height="24" fill="#fff"/><text x="4.2" y="16.2" fill="#000" font-family="Georgia, serif" font-size="9.5" font-weight="700">Me</text></mask><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor" mask="url(#medium-cutout-header)"/></svg>
-      </a>
-      <a href="https://github.com/territorio-lab" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.7-1.3-2.3-.3-4.7-1.1-4.7-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.7 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5Z" fill="currentColor"/></svg>
-      </a>
-      <a href="https://www.behance.net/alineyuri" target="_blank" rel="noopener noreferrer" aria-label="Behance">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h6.2c2.8 0 4.4 1.4 4.4 3.5 0 1.3-.7 2.3-1.8 2.8 1.5.5 2.4 1.6 2.4 3.3 0 2.4-1.8 4-4.9 4H3V5Zm3 2.4v2.8h2.7c1.2 0 1.8-.5 1.8-1.4s-.6-1.4-1.8-1.4H6Zm0 5.1v3.5h3c1.4 0 2.1-.6 2.1-1.8s-.7-1.7-2.1-1.7H6Zm9.2 2.1h5.8c-.2 1.6-1.5 2.5-3.5 2.5-2.7 0-4.5-1.7-4.5-4.3s1.8-4.3 4.4-4.3c2.5 0 4 1.7 4 4.4v.5h-5.8c.1 1 .6 1.5 1.9 1.5.8 0 1.3-.2 1.6-.7h2.2c-.4 1.5-1.8 2.4-3.9 2.4-2.7 0-4.3-1.6-4.3-4.3 0-2.6 1.7-4.3 4.3-4.3 2.4 0 3.9 1.5 3.9 4.1v.4h-5.8c0 .1 0 .2.1.3h.1Zm0-1.8h3.4c-.1-.8-.6-1.2-1.6-1.2-1 0-1.6.4-1.8 1.2Z" fill="currentColor"/></svg>
-      </a>
-    </nav>
-  </header>
+  <nav class="site-nav" aria-label="Navegação principal">
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
 
   <main id="conteudo">
-    <section class="hero section-shell" id="inicio">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <h1>design, tecnologia e território</h1>
-          <p class="hero-description">Laboratório de estudo e fabricação digital; conectando projeto ao território (ou corpo)</p>
-          <div class="about-tags"><span>RHINO / GRASSHOPPER</span><span>CAD / CAM</span><span>CNC</span><span>GIS</span><span>CULTURA MAKER</span><span>OPEN SOURCE</span></div>
+
+    <!-- Abertura -->
+    <section class="intro-block" id="inicio">
+      <h1>Aline Yuri Tsushima Menezes</h1>
+      <p class="tagline">Arquiteta urbanista · Rhino / Grasshopper · CAD/CAM · CNC · GIS · Cultura maker</p>
+      <p class="intro">Arquiteta urbanista com experiência em arquitetura, dados urbanos, fluxos de trabalho CAD/CAM e fabricação digital.</p>
+      <p class="contact">
+        São Paulo, Brasil · <a href="mailto:alineyuritm@gmail.com">alineyuritm@gmail.com</a> · <a href="https://wa.me/qr/VM5VWD7AJVGPO1">WhatsApp</a><br>
+        <a href="https://www.instagram.com/territoriolab.io/">Instagram</a> · <a href="https://www.linkedin.com/in/alineyuritm/">LinkedIn</a> · <a href="https://alineyuritm.medium.com/">Medium</a> · <a href="https://github.com/territorio-lab">GitHub</a> · <a href="https://www.behance.net/alineyuri">Behance</a>
+      </p>
+    </section>
+
+    <div class="sheets">
+
+      <!-- Sobre -->
+      <section class="page" id="sobre" aria-labelledby="sobre-titulo">
+        <div class="page-header">Território Lab</div>
+        <header class="page-title">
+          <h1 id="sobre-titulo">Sobre</h1>
+          <p class="subtitle">Arquitetura · Fabricação digital · Território</p>
+        </header>
+
+        <p>Arquiteta urbanista formada pelo Centro Universitário SENAC.</p>
+        <p>Atuei como assessora técnica no programa <a href="https://www.fablablivresp.prefeitura.sp.gov.br/">Fab Lab Livre SP</a>, rede pública de laboratórios de fabricação digital da cidade de São Paulo, responsável pelos projetos de arquitetura, pelo acompanhamento das obras de novas unidades e pela gestão da política pública.</p>
+        <p>Também fui projetista de móveis planejados e desenvolvi modelos 3D para fabricação digital (CAM) com planificação de peças, nesting e geração de toolpaths para CNC na <a href="https://zeromaquina.com.br/">Zero Máquina</a>.</p>
+        <p>Criei o <a href="https://www.instagram.com/territoriolab.io/">Território Lab</a> como plataforma para investigar processos de projeto e fabricação, onde reúno arquitetura, design de produto, cartografia e ferramentas digitais.</p>
+
+        <figure class="banner">
+          <img src="imagens/fab-lab/foto4-alvarenga.jpg" alt="Panorama do Fab Lab Livre SP no CEU Alvarenga">
+          <figcaption>Fab Lab Livre SP — CEU Alvarenga</figcaption>
+        </figure>
+
+        <h2>Competências</h2>
+        <div class="skills-grid">
+          <div>
+            <strong>Arquitetura e urbanismo</strong>
+            Projeto arquitetônico, acompanhamento de obra, orçamentos e cronogramas físico-financeiros, compras públicas.
+          </div>
+          <div>
+            <strong>Fabricação digital</strong>
+            Modelagem 3D para CAM, planificação de peças, nesting, toolpaths para CNC.
+          </div>
+          <div>
+            <strong>Mobiliário</strong>
+            Medição em obra, projeto executivo, listas de peças e arquivos de corte e montagem.
+          </div>
+          <div>
+            <strong>Cartografia e território</strong>
+            Mapas temáticos, leitura da paisagem urbana, geoprocessamento (QGIS).
+          </div>
+          <div>
+            <strong>Cultura maker</strong>
+            Laboratórios públicos de fabricação, política pública, open source.
+          </div>
+          <div>
+            <strong>Comunicação e design</strong>
+            Branding, layout, vídeo, interface e experiência do usuário.
+          </div>
         </div>
-      </div>
-    </section>
 
-    <section class="projects section-shell section-block" id="projetos">
-      <h2 class="section-title">PROJETOS</h2>
+        <h2>Ferramentas e idiomas</h2>
+        <dl class="cv-list tools-groups">
+          <dt>Arquitetura e design</dt>
+          <dd>AutoCAD · SketchUp · Rhinoceros · Grasshopper · Revit · ArchiCAD · Promob · Twinmotion · Blender · Fusion 360 · Illustrator · Photoshop · InDesign · Inkscape · Canva</dd>
+          <dt>Urbanismo</dt>
+          <dd>QGIS</dd>
+          <dt>Administração</dt>
+          <dd>SEI! · Notion · Trello · Clockify</dd>
+          <dt>Computação</dt>
+          <dd>Python · R · C Shell · CSS · JavaScript</dd>
+          <dt>Idiomas</dt>
+          <dd>Inglês intermediário · Espanhol básico</dd>
+        </dl>
 
-      <div class="project-grid" id="project-grid">
-        <article class="project-card" data-category="espaços públicos">
-          <a class="project-link" href="projetos/espacos-publicos.html" aria-label="Saiba mais sobre espaços públicos">
-            <div class="project-art project-image"><img src="imagens/foto1-jp.png" alt="Foto principal do projeto de espaços públicos no Jardim Paulistano"></div>
-            <div class="project-meta"><span>ESPAÇOS PÚBLICOS</span><span>2025 ↗</span></div>
-           </a>
-        </article>
-        <article class="project-card" data-category="fabricação digital">
-          <a class="project-link" href="projetos/fabricacao-cnc.html" aria-label="Saiba mais sobre cartografias físicas">
-            <div class="project-art art-map"><span class="art-index">TL / 002</span><div class="map-rings"></div><span class="map-pin">×</span><span class="art-caption">DADOS → SUPERFÍCIE</span></div>
-            <div class="project-meta"><span>FABRICAÇÃO DIGITAL</span><span>2026 ↗</span></div>
-          </a>
-        </article>
-        <article class="project-card" data-category="inovação e tecnologia">
-          <a class="project-link" href="projetos/inovacao-e-tecnologia.html" aria-label="Saiba mais sobre geometrias paramétricas">
-            <div class="project-art art-parametric"><span class="art-index">TL / 003</span><div class="parametric-grid"></div><span class="art-caption">PARÂMETRO / VARIAÇÃO / FORMA</span></div>
-            <div class="project-meta"><span>INOVAÇÃO / TECNOLOGIA</span><span>2021 ↗</span></div>
-          </a>
-        </article>
-        <article class="project-card" data-category="dados urbanos">
-          <a class="project-link" href="projetos/dados-e-territorio.html" aria-label="Saiba mais sobre o TCC Eixo Moema-Capão">
-            <div class="project-art project-image"><img src="imagens/eixo-moema-capao-capa.png" alt="Capa do TCC Eixo Moema-Capão"></div>
-            <div class="project-meta"><span>DADOS URBANOS</span><span>2020 ↗</span></div>
-           </a>
-        </article>
-      </div>
-    </section>
+        <h2>Cursos livres</h2>
+        <dl class="cv-list cv-compact">
+          <dt>2026</dt><dd>Introdução à linguagem C e desenvolvimento web · 42 São Paulo</dd>
+          <dt>2026</dt><dd>Lean Six Sigma Yellow Belt · FM2S</dd>
+          <dt>2025</dt><dd>Rhinoceros para design de móveis · Chris Vivanco</dd>
+          <dt>2025</dt><dd>Design de móveis com router CNC · Daniel Tuux</dd>
+          <dt>2025</dt><dd>Revit Architecture · SENAI</dd>
+          <dt>2024</dt><dd>Usinagem CNC: Fusion 360 · Fab Lab Galeria Olido</dd>
+          <dt>2022</dt><dd>Infografia, dataviz e infodesign: conceitos e prática · Platô</dd>
+          <dt>2020</dt><dd>Introdução à Ciência da Computação com Python · IME-USP</dd>
+          <dt>2019</dt><dd>Gerenciamento de projetos PMI · SENAI</dd>
+        </dl>
 
-    <section class="about section-shell section-block" id="sobre">
-      <div class="about-index"><figure class="about-photo"><img src="imagens/foto-perfil.jpeg" alt="Foto de perfil do Território Lab"></figure></div>
-      <div class="about-copy">
-        <h2>ALINE YURI TSUSHIMA</h2>
-        <p class="about-role">Arquiteta urbanista formada pelo Centro Universitário SENAC</p>
-        <p>Atuei como assessora técnica na equipe da rede <a href="https://www.fablablivresp.prefeitura.sp.gov.br/" target="_blank" rel="noopener noreferrer"><u>Fab Lab Livre SP</u></a>, rede pública de laboratórios de fabricação digital da cidade de São Paulo, responsável pelos projetos de arquitetura e gestão da política pública.</p>
-        <p>Na <a href="https://zeromaquina.com.br/" target="_blank" rel="noopener noreferrer"><u>Zero Máquina</u></a> desenvolvi modelos 3D para fabricação digital (CAM) como planificação de peças, nesting e geração de toolpaths para CNC.</p>
-        <p>Criei o Território Lab como plataforma para investigar processos de projeto e fabricação onde reúno arquitetura, design de produto, cartografia e ferramentas digitais dentro do método de experimentação.</p>
-      </div>
-    </section>
 
-    <section class="contact-section" id="contato">
-      <div class="section-shell contact-layout">
-        <h2>CONTATO</h2>
-        <p>Para projetos, colaborações ou experimentos pessoais entre em contato por e-mail <strong>alineyuritm@gmail.com</strong> ou <a class="contact-link" href="https://wa.me/qr/VM5VWD7AJVGPO1"><u>Whatsapp</u></a></p>
+        <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+      </section>
+
+      <!-- Portfólio -->
+      <div class="portfolio" id="portfolio">
+
+        <section class="page cover" aria-labelledby="portfolio-titulo">
+          <div class="page-header">Território Lab</div>
+          <h1 id="portfolio-titulo">Portfólio</h1>
+          <p class="subtitle">Aline Yuri Tsushima Menezes</p>
+          <p class="contact">
+            Dezembro de 2026, São Paulo, Brasil · <a href="mailto:alineyuritm@gmail.com">alineyuritm@gmail.com</a><br>
+            <a href="https://www.instagram.com/territoriolab.io/">Instagram</a> · <a href="https://www.linkedin.com/in/alineyuritm/">LinkedIn</a> · <a href="https://www.behance.net/alineyuri">Behance</a>
+          </p>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </section>
+
+        <!-- Zero Máquina (fotos da postagem do Instagram ainda por adicionar) -->
+        <article class="page project" id="zero-maquina" aria-labelledby="zero-maquina-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="zero-maquina-titulo">Zero Máquina — Fabricação Digital</h1>
+            <p class="subtitle">Arquiteta projetista | Modelagem 3D, CAM, CNC</p>
+            <p class="meta">Zero Máquina · 2026</p>
+          </header>
+
+          <div class="project-body">
+            <div class="media-grid">
+              <a class="contain" href="imagens/zero-maquina/rodeio3.jpeg"><img src="imagens/zero-maquina/rodeio3.jpeg" alt="Diagrama de montagem do forro do Rodeio Haddock Lobo, com especificação de materiais" loading="lazy"></a>
+              <a href="imagens/zero-maquina/rodeio2.jpeg"><img src="imagens/zero-maquina/rodeio2.jpeg" alt="Painel de madeira perfurada usinado para o forro" loading="lazy"></a>
+              <a href="imagens/zero-maquina/rodeio.jpeg"><img src="imagens/zero-maquina/rodeio.jpeg" alt="Forro de madeira do Rodeio Haddock Lobo em obra" loading="lazy"></a>
+              <a href="imagens/zero-maquina/rodeio4.jpeg"><img src="imagens/zero-maquina/rodeio4.jpeg" alt="Conferência de medidas de peças na obra do Rodeio" loading="lazy"></a>
+              <video src="imagens/zero-maquina/rodeio-video.mp4" aria-label="Vídeo do forro do Rodeio Haddock Lobo" autoplay muted loop playsinline preload="metadata"></video>
+              <a href="imagens/zero-maquina/pergolato2.jpeg"><img src="imagens/zero-maquina/pergolato2.jpeg" alt="Modelo do pergolado do Club Lemon no Rhinoceros" loading="lazy"></a>
+              <a href="imagens/zero-maquina/pergolato1.jpeg"><img src="imagens/zero-maquina/pergolato1.jpeg" alt="Instalação do pergolado de ripas de madeira do Club Lemon" loading="lazy"></a>
+              <video src="imagens/zero-maquina/pergolato-video1%20.mp4" aria-label="Vídeo do pergolado do Club Lemon" autoplay muted loop playsinline preload="metadata"></video>
+              <a class="contain" href="imagens/zero-maquina/molde-sapata.jpeg"><img src="imagens/zero-maquina/molde-sapata.jpeg" alt="Modelo 3D do gabarito de sapata" loading="lazy"></a>
+              <a class="contain" href="imagens/zero-maquina/cnc.jpeg"><img src="imagens/zero-maquina/cnc.jpeg" alt="Plano de corte (nesting) de duas chapas de 30 mm: base inferior e superior" loading="lazy"></a>
+              <a class="contain" href="imagens/zero-maquina/cnc1.jpeg"><img src="imagens/zero-maquina/cnc1.jpeg" alt="Plano de corte (nesting) de peças numeradas para CNC" loading="lazy"></a>
+              <a class="contain" href="imagens/zero-maquina/clockfy.jpeg"><img src="imagens/zero-maquina/clockfy.jpeg" alt="Controle de horas de usinagem por máquina no Clockify" loading="lazy"></a>
+            </div>
+
+            <div class="text-block">
+              <h2>Descrição</h2>
+              <p>Na <a href="https://zeromaquina.com.br/">Zero Máquina</a> trabalhei na interface entre projeto digital e produção física: desenvolvimento de modelos 3D, programação e preparação de arquivos técnicos para fabricação digital (CAM), garantindo a compatibilidade entre geometria, material e processo construtivo. Entre os trabalhos, o forro de madeira do Rodeio Haddock Lobo, o pergolado do Club Lemon e gabaritos de sapata para a PETI.</p>
+
+              <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Modelagem 3D e preparação de arquivos técnicos (CAM)
+- Planificação de peças, nesting e toolpaths para CNC
+- Diagramas de montagem com especificação de materiais
+- Controle das horas de usinagem por máquina</pre>
+              <p class="download"><a href="https://www.instagram.com/p/DekgWs1iWMG/">Ver a postagem no Instagram →</a></p>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <!-- Grupo Primeira Linha -->
+        <article class="page project" id="primeira-linha" aria-labelledby="primeira-linha-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="primeira-linha-titulo">Grupo Primeira Linha</h1>
+            <p class="subtitle">Projetista de móveis | Cut Pro</p>
+            <p class="meta">Grupo Primeira Linha · 2025</p>
+          </header>
+
+          <div class="project-body">
+            <div class="media-grid media-grid-3">
+              <a class="contain" href="imagens/primeira-linha/pl1.png"><img src="imagens/primeira-linha/pl1.png" alt="Perspectiva de quarto com armários, painel e cabeceira, com anotações de materiais" loading="lazy"></a>
+              <a class="contain" href="imagens/primeira-linha/pl2.png"><img src="imagens/primeira-linha/pl2.png" alt="Elevação cotada de parede com bancada e prateleiras" loading="lazy"></a>
+              <a class="contain" href="imagens/primeira-linha/pl3.png"><img src="imagens/primeira-linha/pl3.png" alt="Elevação cotada de gabinete com bancada de pedra e cuba" loading="lazy"></a>
+              <a href="imagens/primeira-linha/pl4.jpeg"><img src="imagens/primeira-linha/pl4.jpeg" alt="Gaveteiro com rodízios executado" loading="lazy"></a>
+              <a href="imagens/primeira-linha/pl5.jpeg"><img src="imagens/primeira-linha/pl5.jpeg" alt="Armário aéreo, nichos e bancada executados" loading="lazy"></a>
+              <a href="imagens/primeira-linha/pl6.jpeg"><img src="imagens/primeira-linha/pl6.jpeg" alt="Armário de canto executado" loading="lazy"></a>
+            </div>
+
+            <div class="text-block">
+              <h2>Descrição</h2>
+              <p>Projeto de móveis no Grupo Primeira Linha, da visita técnica de medição ao projeto executivo e aos arquivos de corte e montagem enviados para a produção.</p>
+
+              <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Visitas técnicas de medição
+- Projetos executivos: perspectivas e elevações cotadas
+  com especificação de materiais
+- Listas de peças e especificações (dimensões e materiais)
+- Arquivos de corte e montagem no Cut Pro</pre>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <!-- Fab Lab Livre SP -->
+        <article class="page project" id="fab-lab-livre-sp" aria-labelledby="p1-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="p1-titulo">Rede Fab Lab Livre SP</h1>
+            <p class="subtitle">Projeto arquitetônico e gerenciamento de obra | Rhinoceros, CAD</p>
+            <p class="meta">Fab Lab Livre SP · 2024–25 · São Paulo, Brasil · Executado</p>
+          </header>
+
+          <div class="project-body">
+            <figure class="project-hero">
+              <a href="imagens/fab-lab/foto1-jp.png"><img src="imagens/fab-lab/foto1-jp.png" alt="Fab Lab Livre SP no CEU Jardim Paulistano"></a>
+            </figure>
+
+            <div>
+              <div class="media-grid">
+                <a href="imagens/fab-lab/perspectiva_ceu_paulistano.png"><img src="imagens/fab-lab/perspectiva_ceu_paulistano.png" alt="Perspectiva do projeto no CEU Jardim Paulistano" loading="lazy"></a>
+                <a href="imagens/fab-lab/planta-paulistano.png"><img src="imagens/fab-lab/planta-paulistano.png" alt="Planta do projeto no CEU Jardim Paulistano" loading="lazy"></a>
+                <a href="imagens/fab-lab/perspectiva_ceu_alvarenga.png"><img src="imagens/fab-lab/perspectiva_ceu_alvarenga.png" alt="Perspectiva do projeto no CEU Alvarenga" loading="lazy"></a>
+                <a href="imagens/fab-lab/perspectiva_ceu_paraisopolis.png"><img src="imagens/fab-lab/perspectiva_ceu_paraisopolis.png" alt="Perspectiva do projeto no CEU Paraisópolis" loading="lazy"></a>
+              </div>
+
+              <div class="text-block">
+                <h2>Descrição do projeto</h2>
+                <p>Projeto arquitetônico e acompanhamento de obra de três novas unidades da rede Fab Lab Livre SP, a rede pública de laboratórios de fabricação digital da cidade de São Paulo, implantadas nos CEUs Jardim Paulistano, Alvarenga e Paraisópolis. O projeto foi feito durante minha atuação como assessora técnica da rede (2019–2025), na Secretaria Municipal de Inovação e Tecnologia da Prefeitura de São Paulo.</p>
+
+                <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Projeto arquitetônico de três unidades (CEU Jardim
+  Paulistano, CEU Alvarenga e CEU Paraisópolis)
+- Plantas e perspectivas; modelagem em Rhinoceros e CAD
+- Acompanhamento das obras de novas unidades
+- Planilhas orçamentárias e cronogramas físico-financeiros
+- Logística de mobiliário e equipamentos
+- Documentos para compras públicas
+- Geoprocessamento de mapas no QGIS
+- Gestão de redes sociais da rede</pre>
+              </div>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <!-- P2: TCC Eixo Moema-Capão -->
+        <article class="page project" id="eixo-moema-capao" aria-labelledby="p2-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="p2-titulo">Eixo Moema-Capão</h1>
+            <p class="subtitle">Mobilidade urbana como prática para requalificação da paisagem cultural</p>
+            <p class="meta">TCC · Centro Universitário SENAC · 2020 · São Paulo, Brasil · Orientação: Ralf José Castanheira Flôres</p>
+          </header>
+
+          <div class="project-body">
+            <figure class="project-hero">
+              <a href="imagens/tcc-mapas/03-evolucao-da-mancha-urbana.jpg"><img src="imagens/tcc-mapas/03-evolucao-da-mancha-urbana.jpg" alt="Mapa: evolução da mancha urbana" loading="lazy"></a>
+            </figure>
+
+            <div>
+              <div class="media-grid">
+                <a href="imagens/tcc-mapas/01-bacias-hidrograficas.jpg"><img src="imagens/tcc-mapas/01-bacias-hidrograficas.jpg" alt="Mapa: bacias hidrográficas de São Paulo" loading="lazy"></a>
+                <a href="imagens/tcc-mapas/02-mapa-da-desigualdade.jpg"><img src="imagens/tcc-mapas/02-mapa-da-desigualdade.jpg" alt="Mapa da desigualdade" loading="lazy"></a>
+                <a href="imagens/tcc-mapas/07-centralidades.jpg"><img src="imagens/tcc-mapas/07-centralidades.jpg" alt="Mapa: centralidades" loading="lazy"></a>
+                <a href="imagens/tcc-mapas/10-demandas-e-proposta.jpg"><img src="imagens/tcc-mapas/10-demandas-e-proposta.jpg" alt="Mapa: demandas e proposta de intervenção" loading="lazy"></a>
+              </div>
+
+              <div class="text-block">
+                <h2>Descrição do projeto</h2>
+                <p>Trabalho de Conclusão de Curso em Arquitetura e Urbanismo que lê o eixo entre Moema e o Capão Redondo, na bacia do rio Pinheiros, a partir da paisagem cultural: bacias hidrográficas, evolução da mancha urbana, desigualdade, padrões de deslocamento e centralidades. A partir dessa leitura, propõe estratégias de intervenção apoiadas na mobilidade urbana.</p>
+
+                <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Leitura territorial e da paisagem cultural
+- Dez mapas temáticos (bacias, desigualdade, mancha urbana,
+  deslocamentos, centralidades, favelas, perfil do percurso)
+- Definição do eixo de intervenção e área de influência
+- Proposta e roteiro temático de intervenção
+- Caderno final com 112 páginas</pre>
+                <p class="download"><a href="tcc.html">Ler o caderno online →</a> · <a href="documentos/tcc-eixo-moema-capao.pdf" download>Baixar em PDF (24 MB)</a></p>
+              </div>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <!-- Estágio: Comunicação na Secretaria de Inovação e Tecnologia -->
+        <article class="page project" id="comunicacao-smit" aria-labelledby="comunicacao-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="comunicacao-titulo">Coordenadoria de Gestão de TI</h1>
+            <p class="subtitle">Comunicadora social (estágio)</p>
+            <p class="meta">Secretaria Municipal de Inovação e Tecnologia · Prefeitura de São Paulo · 2017–2019 · São Paulo, Brasil</p>
+          </header>
+
+          <div class="project-body">
+            <figure class="project-hero natural">
+              <a href="relatorio-smit.html"><img src="imagens/relatorio-smit/p001.jpg" alt="Capa do relatório São Paulo mais inteligente e humana" loading="lazy"></a>
+            </figure>
+
+            <div class="text-block">
+              <h2>Descrição</h2>
+              <p>Estágio em comunicação na Coordenadoria de Gestão de TI da Secretaria Municipal de Inovação e Tecnologia, cuidando da comunicação digital e física da coordenadoria. Entre os trabalhos do período está o relatório-diagnóstico “São Paulo mais inteligente e humana” (2019), primeira versão da estratégia de cidade inteligente da secretaria.</p>
+
+              <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Estratégias de comunicação digital e física
+- Branding e layouts
+- Produção e edição de vídeos institucionais
+- Cobertura de eventos</pre>
+              <p class="download"><a href="relatorio-smit.html">Folhear o relatório online →</a></p>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <!-- Estágio: Cenografia na Möeller & Botelho -->
+        <article class="page project" id="cenografia" aria-labelledby="cenografia-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="cenografia-titulo">Cenografia</h1>
+            <p class="subtitle">“O que terá acontecido a Baby Jane?” e “Rocky Horror Show” (estágio)</p>
+            <p class="meta">Möeller &amp; Botelho · 2016 · Teatro Porto Seguro, São Paulo</p>
+          </header>
+
+          <div class="project-body">
+            <div class="media-grid media-grid-3 landscape">
+              <a href="imagens/cenografia/baby-jane-quarto.jpg"><img src="imagens/cenografia/baby-jane-quarto.jpg" alt="Cenário de “O que terá acontecido a Baby Jane?”: quarto com cama hospitalar e poltrona" loading="lazy"></a>
+              <a href="imagens/cenografia/baby-jane-sala.jpg"><img src="imagens/cenografia/baby-jane-sala.jpg" alt="Cenário de “O que terá acontecido a Baby Jane?”: sala com piano e parede de fotografias" loading="lazy"></a>
+              <a href="imagens/cenografia/baby-jane-janela.jpg"><img src="imagens/cenografia/baby-jane-janela.jpg" alt="Cena de “O que terá acontecido a Baby Jane?” com a luz da janela projetada na parede" loading="lazy"></a>
+              <a href="imagens/cenografia/rocky-horror-palco.jpg"><img src="imagens/cenografia/rocky-horror-palco.jpg" alt="Palco de “Rocky Horror Show” com a estrutura art déco iluminada" loading="lazy"></a>
+              <a href="imagens/cenografia/rocky-horror-torres.jpg"><img src="imagens/cenografia/rocky-horror-torres.jpg" alt="Cena de “Rocky Horror Show” entre as torres de luz do cenário" loading="lazy"></a>
+              <a href="imagens/cenografia/rocky-horror-elenco.jpg"><img src="imagens/cenografia/rocky-horror-elenco.jpg" alt="Elenco de “Rocky Horror Show” no cenário com o sofá em forma de lábios" loading="lazy"></a>
+            </div>
+
+            <div class="text-block">
+              <h2>Descrição</h2>
+              <p>Estágio em cenografia na Möeller &amp; Botelho, nos espetáculos “O que terá acontecido a Baby Jane?” (2016), com Eva Wilma e Nicette Bruno, e “Rocky Horror Show” (2017), ambos em cartaz no Teatro Porto Seguro.</p>
+
+              <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Planejamento de logística
+- Projeto de layout e estrutura de palco
+- Criação e seleção de adereços e mobiliário</pre>
+              <p class="download"><a href="https://www.teatroportoseguro.com.br/event/o-que-tera-acontecido-a-baby-jane/">Baby Jane no Teatro Porto →</a> · <a href="https://www.teatroportoseguro.com.br/event/rocky-horror-show-2/">Rocky Horror Show no Teatro Porto →</a></p>
+              <p class="photo-credit">Fotos: divulgação, Teatro Porto Seguro.</p>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <!-- XDS -->
+        <article class="page project" id="xds" aria-labelledby="xds-titulo">
+          <div class="page-header">Território Lab</div>
+          <header class="page-title">
+            <h1 id="xds-titulo">XDS Extended Development Solutions</h1>
+            <p class="subtitle">Designer de app</p>
+            <p class="meta">XDS · 2015</p>
+          </header>
+
+          <div class="project-body">
+            <figure class="project-hero natural">
+              <a href="imagens/xds/xdsextendeddevelopmentsolutions_cover.jpg"><img src="imagens/xds/xdsextendeddevelopmentsolutions_cover.jpg" alt="Identidade visual da XDS Extended Development Solutions" loading="lazy"></a>
+            </figure>
+
+            <div class="text-block">
+              <h2>Descrição</h2>
+              <p>Design de interface para aplicativo: iconografia, criação de layout e templates e prototipação, com foco em usabilidade e experiência do usuário.</p>
+
+              <h2>Atuação e entregas</h2>
+<pre class="skills-code">- Iconografia
+- Layout e templates
+- Prototipação de interface
+- Usabilidade e experiência do usuário (UX)</pre>
+            </div>
+          </div>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </article>
+
+        <section class="page cover cover-end" id="contato" aria-labelledby="contato-titulo">
+          <div class="page-header">Território Lab</div>
+          <img class="end-photo" src="imagens/foto-perfil.jpeg" alt="Foto de Aline Yuri Tsushima Menezes">
+          <h2 class="end-title" id="contato-titulo">Contato</h2>
+          <p class="subtitle">Aline Yuri Tsushima Menezes</p>
+          <p class="contact">
+            <a href="mailto:alineyuritm@gmail.com">alineyuritm@gmail.com</a> · <a href="https://wa.me/qr/VM5VWD7AJVGPO1">WhatsApp</a>
+          </p>
+          <footer class="page-footer">Aline Yuri Tsushima Menezes</footer>
+        </section>
+
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <nav class="social-links footer-social" aria-label="Redes sociais">
-      <a href="https://www.instagram.com/territoriolab.io/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/alineyuritm/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5A1.5 1.5 0 1 0 5 5.5a1.5 1.5 0 0 0 0 3ZM3.8 10h2.4v10H3.8V10Zm4 0h2.3v1.4h.1c.3-.6 1.2-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8V20h-2.4v-4.9c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H7.8V10Z" fill="currentColor"/></svg>
-      </a>
-      <a href="https://alineyuritm.medium.com/" target="_blank" rel="noopener noreferrer" aria-label="Medium">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><mask id="medium-cutout-footer"><rect width="24" height="24" fill="#fff"/><text x="4.2" y="16.2" fill="#000" font-family="Georgia, serif" font-size="9.5" font-weight="700">Me</text></mask><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor" mask="url(#medium-cutout-footer)"/></svg>
-      </a>
-      <a href="https://github.com/territorio-lab" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.7-1.3-2.3-.3-4.7-1.1-4.7-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.7 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5Z" fill="currentColor"/></svg>
-      </a>
-      <a href="https://www.behance.net/alineyuri" target="_blank" rel="noopener noreferrer" aria-label="Behance">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h6.2c2.8 0 4.4 1.4 4.4 3.5 0 1.3-.7 2.3-1.8 2.8 1.5.5 2.4 1.6 2.4 3.3 0 2.4-1.8 4-4.9 4H3V5Zm3 2.4v2.8h2.7c1.2 0 1.8-.5 1.8-1.4s-.6-1.4-1.8-1.4H6Zm0 5.1v3.5h3c1.4 0 2.1-.6 2.1-1.8s-.7-1.7-2.1-1.7H6Zm9.2 2.1h5.8c-.2 1.6-1.5 2.5-3.5 2.5-2.7 0-4.5-1.7-4.5-4.3s1.8-4.3 4.4-4.3c2.5 0 4 1.7 4 4.4v.5h-5.8c.1 1 .6 1.5 1.9 1.5.8 0 1.3-.2 1.6-.7h2.2c-.4 1.5-1.8 2.4-3.9 2.4-2.7 0-4.3-1.6-4.3-4.3 0-2.6 1.7-4.3 4.3-4.3 2.4 0 3.9 1.5 3.9 4.1v.4h-5.8c0 .1 0 .2.1.3h.1Zm0-1.8h3.4c-.1-.8-.6-1.2-1.6-1.2-1 0-1.6.4-1.8 1.2Z" fill="currentColor"/></svg>
-      </a>
-    </nav>
-  </footer>
+  <footer class="site-footer">© 2026 Aline Yuri Tsushima Menezes · Território Lab</footer>
 </body>
 </html>

@@ -1,12 +1,13 @@
-TERRITÓRIO LAB — SITE ESTÁTICO
+TERRITÓRIO LAB — PORTFÓLIO
 
-Estrutura:
-- index.html: página inicial
-- style.css: identidade visual e estilos de todas as páginas
-- script.js: filtros, menu e ano automático
-- projetos/: páginas individuais de projetos
-- laboratorio/: páginas de processo e método
+Site estático de uma página, no formato de caderno A4.
 
-Para usar: copie o conteúdo desta pasta para a raiz do repositório territorio-lab.github.io, preservando as pastas projetos/ e laboratorio/. Abra index.html localmente para testar. Publique com commit + push no GitHub Desktop.
+- index.html: abertura, sobre, portfólio e contato
+- tcc.html: caderno do TCC para folhear (flipbook.js + vendor/page-flip)
+- relatorio-smit.html: relatório da SMIT para folhear (mesmo flipbook.js)
+- style.css: estilos (tela, celular e impressão)
+- imagens/, documentos/: fotos, mapas e PDFs (imagens em pastas por projeto)
+- ferramentas/: scripts que geram as páginas dos flip books a partir dos PDFs
 
-IMPORTANTE: os textos e composições visuais das páginas internas são modelos provisórios. Troque-os pelos dados, imagens e links reais dos seus projetos. O endereço de e-mail na página inicial também deve ser atualizado antes de publicar.
+Para testar, abra index.html no navegador. Para gerar um PDF do portfólio,
+use Imprimir → Salvar como PDF (cada folha vira uma página A4).
