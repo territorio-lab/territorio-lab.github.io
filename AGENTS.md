@@ -59,10 +59,14 @@ spawn one, write: `You are a subagent. Don't run memo.`
   abertura do portfólio (linha do tempo: experiências e formação com link
   para cada folha, e cursos livres, do mais recente ao mais antigo;
   `ol.timeline`) → uma folha por experiência do CV, da mais recente à
-  mais antiga (Zero Máquina, Primeira Linha, Fab Lab Livre SP, TCC,
-  estágio de comunicação na SMIT, cenografia Möeller & Botelho, XDS) →
+  mais antiga (Território Lab, Zero Máquina, Primeira Linha, Fab Lab Livre SP, TCC,
+  estágio de comunicação na SMIT, cenografia Möeller & Botelho; a XDS saiu em 2026-12-08) →
   folha final Contato (`#contato`: foto quadrada em P&B, e-mail, WhatsApp)
   → rodapé. Não há folha de currículo: cada experiência vive na sua folha.
+- Toda folha começa com `header.page-title` (h1 + subtítulo) e o título fica
+  sempre a 21 mm do topo: não centralize o conteúdo na altura da folha (a
+  Aline pediu distância fixa entre o rótulo do topo e o título). Vale também
+  para a linha do tempo e para o Contato (título, foto e contatos abaixo).
 - Folha de projeto (`article.page.project`): título, subtítulo (atuação |
   ferramentas), linha `.meta`, imagem principal sangrando a folha
   (`.project-hero`, 82mm de altura), 4 quadradas (`.media-grid`), descrição e
@@ -72,10 +76,10 @@ spawn one, write: `You are a subagent. Don't run memo.`
   `.media-grid-3` com 6 itens (Primeira Linha: desenhos em
   cima, fotos da execução embaixo; `a.contain` mostra o desenho inteiro, sem
   cortar cotas) e `.project-hero.natural` (proporção original, sem corte:
-  faixa da XDS), `.media-grid-3.landscape` (fotos 4:3, Cenografia).
+  sem uso desde que a folha da XDS saiu), `.media-grid-3.landscape` (fotos 4:3, Cenografia), `.media-grid.wide` (16:9, 4 por linha: Fab Lab, 4×2 com plantas, obras e panorâmicas do celular; mais que isso estoura com o texto longo da folha), `.media-grid.landscape` (8 itens 4:3 em 4×2 com imagem principal: Território Lab; é o máximo que cabe com a faixa de 82mm).
 - Imagens organizadas por pasta de projeto em `imagens/` (`fab-lab/`,
   `zero-maquina/`, `primeira-linha/`, `cenografia/` (fotos de divulgação do
-  Teatro Porto Seguro, com crédito na folha), `relatorio-smit/`, `xds/`, `tcc/`, `tcc-mapas/`); `foto-perfil.jpeg` na raiz.
+  Teatro Porto Seguro, com crédito na folha), `relatorio-smit/`, `territorio-lab/` (originais HEIC/JPG grandes e capturas do Rhino; o site usa versões reduzidas/recortadas via WIC no PowerShell: `balanco-*`, `fablab-cnc.jpg`, `imp3d-mapa*.jpg`, e os .mp4), `tcc/`, `tcc-mapas/`); `foto-perfil.jpeg` na raiz.
 - Numeração "[ P1/2 ]" é automática (contador CSS); ao adicionar ou remover
   um projeto, atualize `--total` em `.portfolio` no `style.css`.
 - Até 820px a folha perde a altura fixa e ocupa a tela; a grade vira 2×2.
@@ -100,6 +104,15 @@ spawn one, write: `You are a subagent. Don't run memo.`
   esquerda). Índice: capítulos + 10 desafios. O PDF fica em `documentos/`.
 - `flipbook.js` serve aos dois livros: no `#flipbook`, `data-base`,
   `data-page-width`/`data-page-height` (proporção) e `data-alt`.
+- PDF "Currículo Vitae | Portfólio" em
+  `documentos/aline-tsushima-menezes-curriculo-portfolio.pdf`, baixado pelo
+  botão `.download-button` da abertura. É a impressão do `index.html` (uma
+  folha A4 por página, capa `.print-cover` que só existe na impressão), gerada
+  por `py ferramentas/gerar-pdf-portfolio.py` (Edge headless + pymupdf para
+  comprimir as imagens; links apontam para o site publicado). Regere o PDF
+  sempre que mudar o conteúdo das folhas. As regras de celular
+  (`@media screen and (max-width: 820px)`) precisam do `screen`: sem ele, a
+  impressão A4 (~794px) cai nelas e as folhas perdem a altura fixa.
 - Evite outras dependências e frameworks: o site é HTML e CSS estáticos (o
   único JS é o do flip book, carregado só em `tcc.html` e
   `relatorio-smit.html`).
@@ -112,6 +125,20 @@ spawn one, write: `You are a subagent. Don't run memo.`
   `Documents/territorio-lab-backup-2026-12-02.zip`.
 
 ## Changelog
+
+### 2026-12-08 — PDF do currículo e portfólio, folha Território Lab
+
+- PDF "Currículo Vitae | Portfólio" gerado da própria página
+  (`ferramentas/gerar-pdf-portfolio.py`), com capa só de impressão e botão
+  de download na abertura; regras de celular restritas a `screen` para a
+  impressão A4 não cair nelas.
+- Nova folha Território Lab (mapas topográficos em impressão 3D, balanço
+  Montessori em router CNC); saiu a folha da XDS. Rótulo do topo das folhas
+  passou de "Território Lab" para "Portfólio"; links do Instagram
+  @territoriolab.io retirados (ainda não divulgar).
+- Folha do Fab Lab refeita com fotos das obras e unidades em funcionamento.
+- Só os arquivos usados pelo site vão para o git: originais grandes (HEIC,
+  JPG da câmera, capturas do Rhino, DXF) ficam fora.
 
 ### 2026-12-02 — Site refeito do zero no formato dfmd.mx
 

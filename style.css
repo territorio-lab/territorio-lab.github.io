@@ -224,24 +224,16 @@ h1 {
   text-align: justify;
 }
 
-.page-title p,
-.cover p { text-align: center; }
+.page-title p { text-align: center; }
 
-/* Capas (abertura e fechamento do portfólio) */
-.page.cover {
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
+/* Folha de Contato: título no topo, como as outras; foto e contatos abaixo */
+.contact-page { align-items: center; }
 
-.cover .contact {
+.contact-page .contact {
   font-size: 8.8pt;
   color: var(--ink);
+  text-align: center;
 }
-
-.cover-end .end-title,
-.cover-end .subtitle,
-.cover-end .contact { color: #666666; }
 
 .end-photo {
   width: 80mm;
@@ -252,16 +244,8 @@ h1 {
   filter: grayscale(100%);
 }
 
-.page .end-title {
-  margin: 3mm 0;
-  font-size: 12.5pt;
-  font-weight: 400;
-  letter-spacing: 0.06em;
-}
 
 /* ---------- Abertura do portfólio: linha do tempo ---------- */
-
-.timeline-page { justify-content: center; }
 
 .timeline {
   --year-w: 22mm;
@@ -306,7 +290,12 @@ h1 {
   border: 1px solid var(--ink);
   border-radius: 50%;
   background: var(--sheet);
+  transition: background-color 0.15s ease;
 }
+
+/* Ao passar o mouse (ou focar o link pelo teclado), a bolinha fica preta */
+.timeline li:hover::before,
+.timeline li:focus-within::before { background: var(--ink); }
 
 .timeline time {
   color: var(--ink-2);
@@ -329,15 +318,11 @@ h1 {
 .timeline a:hover .timeline-go,
 .timeline a:focus-visible .timeline-go { color: var(--ink); }
 
-.timeline-compact { font-size: 8.4pt; }
+.timeline-compact { --gap: 4mm; font-size: 8.4pt; }
 .timeline-compact li { padding-bottom: 3.2mm; }
-.timeline-compact li::before {
-  top: 1.4mm;
-  left: calc(var(--year-w) + var(--gap) / 2 - 0.8mm);
-  width: 1.6mm;
-  height: 1.6mm;
-  background: var(--ink);
-}
+/* Cursos livres: só o ano, sem a linha e as bolinhas */
+.timeline-compact::before,
+.timeline-compact li::before { display: none; }
 
 /* ---------- Folha de projeto ---------- */
 
@@ -382,8 +367,11 @@ h1 {
 
 /* Variações para folhas com menos imagens */
 .media-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.media-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .media-grid .contain img { object-fit: contain; background: var(--sheet); }
-.media-grid.landscape img { aspect-ratio: 4 / 3; }
+.media-grid.landscape img,
+.media-grid.landscape video { aspect-ratio: 4 / 3; }
+.media-grid.wide img { aspect-ratio: 16 / 9; }
 
 .page .photo-credit {
   margin: 1.5mm 0 0;
@@ -539,7 +527,7 @@ h1 {
 /* ---------- Telas menores que uma folha A4 ----------
    A folha deixa de ter altura fixa e ocupa a largura da tela. */
 
-@media (max-width: 820px) {
+@media screen and (max-width: 820px) {
   .timeline { --year-w: 17mm; --gap: 7mm; }
 
   :root { --margin: 16px; }
@@ -553,12 +541,10 @@ h1 {
     padding: 40px var(--margin) 44px;
   }
 
-  .page.cover { min-height: 420px; }
 
   .intro,
   .page p { text-align: left; }
-  .page-title p,
-  .cover p { text-align: center; }
+  .page-title p { text-align: center; }
 
   .page-header { top: 14px; }
   .page-footer { bottom: 14px; left: 16px; right: 16px; }
@@ -569,6 +555,7 @@ h1 {
 
   .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .media-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .media-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-hero.natural img { aspect-ratio: auto; }
 
   .text-block { font-size: 10pt; }
@@ -595,6 +582,8 @@ h1 {
   .site-footer,
   .skip-link { display: none; }
 
+  .page.print-cover { display: flex; }
+
   .page {
     margin: 0;
     break-after: page;
@@ -602,7 +591,67 @@ h1 {
     -webkit-print-color-adjust: exact;
   }
 
+  .sheets { padding-bottom: 0; }
+  #contato { break-after: auto; }
+
   a { text-decoration: none; }
+}
+
+/* Botão de download do PDF (abertura) */
+.download { margin: 20px 0 0; }
+
+.download-button {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid var(--ink);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.download-button:hover,
+.download-button:focus-visible {
+  background: var(--ink);
+  color: var(--sheet);
+}
+
+/* Capa do PDF: escondida na tela, primeira folha na impressão */
+.print-cover { display: none; }
+
+.cover-body {
+  margin-top: auto;
+  margin-bottom: 20mm;
+  text-align: center;
+}
+
+.page .cover-body p { text-align: center; }
+
+.page .cover-name {
+  margin: 0 0 4mm;
+  font-size: 20pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.page .cover-tagline {
+  margin: 0 0 6mm;
+  color: var(--ink-2);
+  font-size: 9pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.page .cover-intro {
+  max-width: 120mm;
+  margin: 0 auto 6mm;
+}
+
+.page .cover-place {
+  margin: 0;
+  color: var(--ink-2);
 }
 
 /* ---------- Página do caderno do TCC (tcc.html, flipbook.js) ---------- */
