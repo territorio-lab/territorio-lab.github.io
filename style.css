@@ -334,6 +334,9 @@ h1 {
   gap: 4mm;
 }
 
+/* Folha com texto longo: conteúdo logo abaixo do título, sem centralizar */
+.page.top .project-body { justify-content: flex-start; }
+
 /* Imagem principal sangrando até as bordas da folha */
 .project-hero {
   margin: 0 calc(var(--margin) * -1);
@@ -372,6 +375,8 @@ h1 {
 .media-grid.landscape img,
 .media-grid.landscape video { aspect-ratio: 4 / 3; }
 .media-grid.wide img { aspect-ratio: 16 / 9; }
+.media-grid.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.media-grid.cols-5 img { aspect-ratio: 3 / 2; }
 
 .page .photo-credit {
   margin: 1.5mm 0 0;
@@ -399,9 +404,13 @@ h1 {
   font-size: 8.4pt;
 }
 
+/* Título da seção colado ao texto, com a mesma distância na descrição e na lista */
+.text-block h2 { margin-bottom: 1.5mm; }
+.text-block p + h2 { margin-top: 5mm; }
+
 .skills-code {
   margin: 0;
-  padding: 3mm 4mm;
+  padding: 0 4mm;
   font-family: var(--font);
   font-size: 7.5pt;
   line-height: 1.45;
@@ -423,6 +432,9 @@ h1 {
 }
 
 .download a:hover { border-bottom-color: var(--ink); }
+
+/* Links ao fim das folhas de projeto: afastados da lista de entregas */
+.page .text-block .download { margin: 6mm 0 0; }
 
 /* ---------- Folha "Sobre" ---------- */
 
@@ -556,6 +568,7 @@ h1 {
   .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .media-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .media-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .media-grid.cols-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-hero.natural img { aspect-ratio: auto; }
 
   .text-block { font-size: 10pt; }

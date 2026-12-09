@@ -76,7 +76,7 @@ spawn one, write: `You are a subagent. Don't run memo.`
   `.media-grid-3` com 6 itens (Primeira Linha: desenhos em
   cima, fotos da execução embaixo; `a.contain` mostra o desenho inteiro, sem
   cortar cotas) e `.project-hero.natural` (proporção original, sem corte:
-  sem uso desde que a folha da XDS saiu), `.media-grid-3.landscape` (fotos 4:3, Cenografia), `.media-grid.wide` (16:9, 4 por linha: Fab Lab, 4×2 com plantas, obras e panorâmicas do celular; mais que isso estoura com o texto longo da folha), `.media-grid.landscape` (8 itens 4:3 em 4×2 com imagem principal: Território Lab; é o máximo que cabe com a faixa de 82mm).
+  sem uso desde que a folha da XDS saiu), `.media-grid-3.landscape` (fotos 4:3, Cenografia; a folha usa `.page.top`, que tira a centralização vertical do conteúdo para caber o texto longo), `.media-grid.wide.cols-5` (3:2, 5 por linha: Fab Lab, 5×2 com todas as imagens da pasta, desenhos em cima e fotos embaixo; as fotos grandes do celular entram reduzidas como `*-site.jpg`), `.media-grid.landscape` (8 itens 4:3 em 4×2 com imagem principal: Território Lab; é o máximo que cabe com a faixa de 82mm).
 - Imagens organizadas por pasta de projeto em `imagens/` (`fab-lab/`,
   `zero-maquina/`, `primeira-linha/`, `cenografia/` (fotos de divulgação do
   Teatro Porto Seguro, com crédito na folha), `relatorio-smit/`, `territorio-lab/` (originais HEIC/JPG grandes e capturas do Rhino; o site usa versões reduzidas/recortadas via WIC no PowerShell: `balanco-*`, `fablab-cnc.jpg`, `imp3d-mapa*.jpg`, e os .mp4), `tcc/`, `tcc-mapas/`); `foto-perfil.jpeg` na raiz.
@@ -125,6 +125,15 @@ spawn one, write: `You are a subagent. Don't run memo.`
   `Documents/territorio-lab-backup-2026-12-02.zip`.
 
 ## Changelog
+
+### 2026-12-09 — Textos das folhas, grade do Fab Lab e espaçamentos
+
+- Novos textos de descrição e entregas (Território Lab, Primeira Linha, Fab
+  Lab, Cenografia); na linha do tempo o destaque passou do cargo para o local.
+- Fab Lab com as 10 imagens da pasta em 5×2 (3:2); fotos do celular entram
+  reduzidas (`*-site.jpg`, sem metadados), originais fora do git.
+- Títulos das seções a 1,5 mm do texto, links do fim das folhas a 6 mm da
+  lista; folha da Cenografia alinhada ao topo (`.page.top`).
 
 ### 2026-12-08 — PDF do currículo e portfólio, folha Território Lab
 
