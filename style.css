@@ -176,15 +176,10 @@ h1 {
   letter-spacing: 0.12em;
 }
 
-/* Numeração automática dos projetos: [ P1/2 ] */
-.portfolio {
-  counter-reset: project;
-  --total: "7"; /* atualize ao adicionar ou remover projetos */
-}
-.page.project { counter-increment: project; }
-.page.project .page-header::after {
-  content: " [ P" counter(project) "/" var(--total, "") " ]";
-}
+/* Numeração automática das folhas no rodapé (a capa do PDF não conta) */
+.sheets { counter-reset: folha; }
+.page:not(.print-cover) { counter-increment: folha; }
+.page-footer::before { content: counter(folha); }
 
 .page-title {
   margin-bottom: 6mm;
@@ -204,11 +199,31 @@ h1 {
   text-transform: uppercase;
 }
 
+/* Ferramentas do subtítulo das folhas de projeto, cada uma numa caixa */
+.tool-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5mm 2mm;
+  margin-right: -12mm; /* usa a largura toda, sem o recuo do título */
+  margin-left: -12mm;
+  padding: 0;
+  list-style: none;
+  font-size: 8.6pt;
+}
+
+.tool-tags li {
+  padding: 0.2mm 1.2mm;
+  border: 0.75pt solid var(--ink);
+  line-height: 1.3;
+}
+
 .meta {
   margin: 0;
   font-family: var(--font);
-  font-size: 6.5pt;
+  font-size: 8pt;
   letter-spacing: 0.04em;
+  color: #767676; /* cinza claro, ainda legível sobre o branco */
 }
 
 .page h2 {
@@ -562,6 +577,7 @@ h1 {
   .page-footer { bottom: 14px; left: 16px; right: 16px; }
 
   .page-title { padding: 0; }
+  .tool-tags { margin-right: 0; margin-left: 0; }
 
   .project-hero img { height: auto; aspect-ratio: 16 / 9; }
 

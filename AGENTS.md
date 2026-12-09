@@ -59,7 +59,8 @@ spawn one, write: `You are a subagent. Don't run memo.`
   abertura do portfólio (linha do tempo: experiências e formação com link
   para cada folha, e cursos livres, do mais recente ao mais antigo;
   `ol.timeline`) → uma folha por experiência do CV, da mais recente à
-  mais antiga (Território Lab, Zero Máquina, Primeira Linha, Fab Lab Livre SP, TCC,
+  mais antiga (Território Lab, Zero Máquina, Primeira Linha, Fab Lab Livre SP, TCC, Projetos Acadêmicos (graduação no SENAC, com links
+  para 4 posts do Medium),
   estágio de comunicação na SMIT, cenografia Möeller & Botelho; a XDS saiu em 2026-12-08) →
   folha final Contato (`#contato`: foto quadrada em P&B, e-mail, WhatsApp)
   → rodapé. Não há folha de currículo: cada experiência vive na sua folha.
@@ -67,8 +68,8 @@ spawn one, write: `You are a subagent. Don't run memo.`
   sempre a 21 mm do topo: não centralize o conteúdo na altura da folha (a
   Aline pediu distância fixa entre o rótulo do topo e o título). Vale também
   para a linha do tempo e para o Contato (título, foto e contatos abaixo).
-- Folha de projeto (`article.page.project`): título, subtítulo (atuação |
-  ferramentas), linha `.meta`, imagem principal sangrando a folha
+- Folha de projeto (`article.page.project`): título, ferramentas em caixas
+  (`ul.tool-tags`), linha `.meta` ("ano - local, São Paulo - SP"), imagem principal sangrando a folha
   (`.project-hero`, 82mm de altura), 4 quadradas (`.media-grid`), descrição e
   entregas (`pre.skills-code`). As imagens são links para o arquivo original.
   Variações: `.media-grid` com 12 itens em 4×3 (Zero Máquina: fotos,
@@ -79,9 +80,10 @@ spawn one, write: `You are a subagent. Don't run memo.`
   sem uso desde que a folha da XDS saiu), `.media-grid-3.landscape` (fotos 4:3, Cenografia; a folha usa `.page.top`, que tira a centralização vertical do conteúdo para caber o texto longo), `.media-grid.wide.cols-5` (3:2, 5 por linha: Fab Lab, 5×2 com todas as imagens da pasta, desenhos em cima e fotos embaixo; as fotos grandes do celular entram reduzidas como `*-site.jpg`), `.media-grid.landscape` (8 itens 4:3 em 4×2 com imagem principal: Território Lab; é o máximo que cabe com a faixa de 82mm).
 - Imagens organizadas por pasta de projeto em `imagens/` (`fab-lab/`,
   `zero-maquina/`, `primeira-linha/`, `cenografia/` (fotos de divulgação do
-  Teatro Porto Seguro, com crédito na folha), `relatorio-smit/`, `territorio-lab/` (originais HEIC/JPG grandes e capturas do Rhino; o site usa versões reduzidas/recortadas via WIC no PowerShell: `balanco-*`, `fablab-cnc.jpg`, `imp3d-mapa*.jpg`, e os .mp4), `tcc/`, `tcc-mapas/`); `foto-perfil.jpeg` na raiz.
-- Numeração "[ P1/2 ]" é automática (contador CSS); ao adicionar ou remover
-  um projeto, atualize `--total` em `.portfolio` no `style.css`.
+  Teatro Porto Seguro, com crédito na folha), `relatorio-smit/`, `territorio-lab/` (originais HEIC/JPG grandes e capturas do Rhino; o site usa versões reduzidas/recortadas via WIC no PowerShell: `balanco-*`, `fablab-cnc.jpg`, `imp3d-mapa*.jpg`, e os .mp4), `tcc/`, `tcc-mapas/`, `academicos/`); `foto-perfil.jpeg` na raiz.
+- Cabeçalho de toda folha: "Portfólio – Aline Yuri Tsushima Menezes";
+  rodapé: número da folha, automático (contador CSS `folha`, a capa do PDF
+  não conta). Não há mais "[ P1/7 ]" nem `--total`.
 - Até 820px a folha perde a altura fixa e ocupa a tela; a grade vira 2×2.
   Na impressão, cada folha vira uma página A4.
 - `imagens/` e `documentos/` guardam o conteúdo; `ferramentas/` scripts
@@ -99,7 +101,7 @@ spawn one, write: `You are a subagent. Don't run memo.`
   em preto e branco como o resto do site.
 - `relatorio-smit.html`: mesmo flip book para o relatório "São Paulo mais
   inteligente e humana" (SMIT, 2019), ligado pela folha da Coordenadoria de
-  Gestão de TI. 56 páginas A4 deitadas em `imagens/relatorio-smit/`, geradas
+  Gestão de TIC. 56 páginas A4 deitadas em `imagens/relatorio-smit/`, geradas
   por `ferramentas/gerar-relatorio-smit.py` (sem brancas: o PDF já é par à
   esquerda). Índice: capítulos + 10 desafios. O PDF fica em `documentos/`.
 - `flipbook.js` serve aos dois livros: no `#flipbook`, `data-base`,
@@ -134,6 +136,11 @@ spawn one, write: `You are a subagent. Don't run memo.`
   reduzidas (`*-site.jpg`, sem metadados), originais fora do git.
 - Títulos das seções a 1,5 mm do texto, links do fim das folhas a 6 mm da
   lista; folha da Cenografia alinhada ao topo (`.page.top`).
+- Cabeçalho das folhas com título, ferramentas em caixas (`ul.tool-tags`) e
+  "ano - local" em cinza; topo "Portfólio – Aline Yuri Tsushima Menezes" e
+  número da folha no rodapé (saiu o "[ P1/7 ]").
+- Nova folha Projetos Acadêmicos (SENAC, 2016–2020) com links do Medium;
+  ferramentas da Sobre divididas em Arquitetura e urbanismo / Edição.
 
 ### 2026-12-08 — PDF do currículo e portfólio, folha Território Lab
 
